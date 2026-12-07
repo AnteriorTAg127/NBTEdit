@@ -85,8 +85,13 @@ public final class VanillaCommandBackend {
         }
 
         var target = RayTraceHelper.pickTarget();
-        if (target == null || target.getType() == HitResult.Type.MISS) {
-            message(ModConstants.MESSAGE_NOTHING_TO_EDIT, ChatFormatting.RED);
+        if (target == null) {
+            return;
+        }
+
+        if (target.getType() == HitResult.Type.MISS) {
+            // Looking at nothing: same behaviour as the packet path, edit the item in the main hand.
+            requestItem();
             return;
         }
 
