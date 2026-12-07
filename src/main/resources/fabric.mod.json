@@ -13,6 +13,7 @@
     "issues": "${mod_issues}"
   },
   "icon": "logo-fabric.png",
+  "accessWidener": "nbtedit.accesswidener",
   "license": "GPL-3.0-only",
   "environment": "*",
   "entrypoints": {

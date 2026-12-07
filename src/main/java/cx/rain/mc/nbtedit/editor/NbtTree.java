@@ -99,13 +99,13 @@ public class NbtTree {
 
         private void walkThough(Tag tag) {
             if (tag instanceof CompoundTag compound) {
-                for (var entry : compound.tags.entrySet()) {
+                for (var entry : compound.entrySet()) {
                     newChild(entry.getKey(), entry.getValue());
                 }
             }
 
             if (tag instanceof ListTag list) {
-                for (var item : list.list) {
+                for (var item : list) {
                     newChild(item);
                 }
             }
