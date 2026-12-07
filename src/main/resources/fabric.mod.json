@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${mod_version}",
+  "name": "${mod_full_name}",
+  "description": "${mod_description}",
+  "authors": [
+    "${mod_authors}"
+  ],
+  "contact": {
+    "homepage": "${mod_homepage}",
+    "sources": "${mod_sources}",
+    "issues": "${mod_issues}"
+  },
+  "icon": "logo-fabric.png",
+  "license": "GPL-3.0-only",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "cx.rain.mc.nbtedit.fabric.NBTEditFabric"
+    ],
+    "client": [
+      "cx.rain.mc.nbtedit.fabric.NBTEditFabricClient"
+    ]
+  },
+  "depends": {
+    "fabric-api": "${fabric_api_version_range}",
+    "fabricloader": "${fabric_loader_version_range}",
+    "minecraft": "${fabric_minecraft_version_range}"
+  },
+  "suggests": {
+    "fabric-permissions-api-v0": "${fabric_permission_api_version_range}"
+  }
+}
